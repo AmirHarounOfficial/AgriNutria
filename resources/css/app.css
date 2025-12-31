@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'DM Sans', sans-serif;
+    --font-heading: 'Averia Sans Libre', cursive;
+    --font-handwriting: 'Shadows Into Light', cursive;
+
+    /* Agriox Design Colors */
+    --color-primary: #334b35; /* Dark Green */
+    --color-primary-dark: #243525; /* Darker Green for gradients */
+    --color-primary-light: #446346; /* Lighter Green */
+    
+    --color-secondary: #6d8c54; /* Light Green */
+    --color-secondary-dark: #556e42;
+    
+    --color-accent: #f1cf69; /* Yellow/Gold (Base) */
+    --color-accent-light: #f5dc8f;
+    
+    --color-text-main: #687469; /* Gray Text */
+    --color-text-dark: #1f221f; /* Darker Text */
+    
+    --color-surface: #ffffff;
+    --color-background: #ffffff;
+
+    --animate-bounce-slow: bounce-slow 3s infinite;
+
+    @keyframes bounce-slow {
+        0%, 100% {
+            transform: translateY(-5%);
+            animation-timing-function: cubic-bezier(0.8, 0, 1, 1);
+        }
+        50% {
+            transform: translateY(0);
+            animation-timing-function: cubic-bezier(0, 0, 0.2, 1);
+        }
+    }
+}
